@@ -2,6 +2,7 @@ import {
   generateWeather,
   generateTrailConditions,
   generateSafetyAlerts,
+  generateGearRecommendations
 } from "./mockData.js";
 
 export async function executeTools(
@@ -33,15 +34,22 @@ export async function executeTools(
         );
         break;
 
+      case "recommend_gear":
+        result = generateGearRecommendations(
+          toolCall.input.difficulty,
+          toolCall.input.weather
+        );
+        break;
+
       default:
         result = {
-          error: `Unknown tool: ${toolCall.name}`,
+          error: `Unknown tool: ${toolCall.name}`
         };
     }
 
     results.push({
       tool_call_id: toolCall.id,
-      content: JSON.stringify(result, null, 2),
+      content: JSON.stringify(result, null, 2)
     });
   }
 

@@ -3,52 +3,67 @@ import { Tool } from "@anthropic-ai/sdk/resources/messages";
 export const hikingTools: Tool[] = [
   {
     name: "check_weather",
-    description: "Get weather forecast for hiking location",
+    description:
+      "Retrieves detailed weather forecast including temperature, precipitation, wind conditions, and visibility for hiking planning at a specific location and date",
     input_schema: {
       type: "object",
       properties: {
         location: {
           type: "string",
-          description: "Trail location or nearby city",
+          description: "Trail location or nearby city"
         },
         date: {
           type: "string",
-          description: "Date for forecast (YYYY-MM-DD)",
-        },
+          description: "Date for forecast (YYYY-MM-DD)"
+        }
       },
-      required: ["location", "date"],
-    },
+      required: ["location", "date"]
+    }
   },
   {
     name: "check_trail_conditions",
-    description: "Get current trail conditions and status",
+    description:
+      "Checks current trail status including closures, maintenance work, difficulty changes, snow/ice conditions, and accessibility updates",
     input_schema: {
       type: "object",
       properties: {
         trail_name: {
           type: "string",
-          description: "Name of the hiking trail",
+          description: "Name of the hiking trail"
         },
         park: {
           type: "string",
-          description: "Park or area name",
-        },
+          description: "Park or area name"
+        }
       },
-      required: ["trail_name"],
-    },
+      required: ["trail_name"]
+    }
   },
   {
     name: "get_safety_alerts",
-    description: "Check for safety alerts and warnings",
+    description:
+      "Monitors for active safety warnings including wildlife activity, weather advisories, trail hazards, and emergency notifications in a specified area",
     input_schema: {
       type: "object",
       properties: {
         location: {
           type: "string",
-          description: "Area to check for alerts",
-        },
+          description: "Area to check for alerts"
+        }
       },
-      required: ["location"],
-    },
+      required: ["location"]
+    }
   },
+  {
+    name: "recommend_gear",
+    description: "Suggest hiking gear based on conditions",
+    input_schema: {
+      type: "object",
+      properties: {
+        difficulty: { type: "string" },
+        weather: { type: "string" }
+      },
+      required: ["difficulty"]
+    }
+  }
 ];

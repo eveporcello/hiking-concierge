@@ -1,4 +1,4 @@
-🏔️ Hiking Concierge - Claude Tool Calling Demo
+# 🏔️ Hiking Concierge - Claude Tool Calling Demo
 
 Let's take a look at how Claude's tool calling works by building a hiking assistant.
 

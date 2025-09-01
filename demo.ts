@@ -6,16 +6,18 @@ async function runDemo(): Promise<void> {
   );
 
   const scenarios = [
-    "Should I hike Angels Landing tomorrow?",
+    "What gear should I bring to Angels Landing in bad weather?",
     "I'm a beginner - recommend something easy near Yosemite this weekend",
-    "Planning Half Dome next Saturday - is it safe with current conditions?",
+    "Planning Half Dome next Saturday - is it safe with current conditions?"
   ];
 
   for (let i = 0; i < scenarios.length; i++) {
     console.log(`\n🎯 Demo ${i + 1}:`);
     console.log("─".repeat(60));
 
-    await hikingConcierge(scenarios[i] || "Generic hiking question");
+    await hikingConcierge(
+      scenarios[i] || "Generic hiking question"
+    );
 
     if (i < scenarios.length - 1) {
       console.log("\n" + "🏃‍♂️".repeat(15) + "\n");
