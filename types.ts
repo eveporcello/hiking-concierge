@@ -28,3 +28,11 @@ export interface SafetyAlert {
   description: string;
   recommendations: string[];
 }
+
+export interface GearRecommendations {
+  difficulty: "easy" | "moderate" | "hard" | "very_hard";
+  weather: string;
+  recommended_items: string[];
+  estimated_cost: number;
+  notes: string[];
+}
