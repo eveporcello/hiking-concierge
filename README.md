@@ -2,6 +2,8 @@
 
 Let's take a look at how Claude's tool calling works by building a hiking assistant that can check weather, trail conditions, safety alerts, and recommend gear.
 
+* 📽️ [Presentation Slides](https://www.canva.com/design/DAGxSE6aXKI/Qc_UJgeViicxf3JPMauv6A/edit?utm_content=DAGxSE6aXKI&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
+
 ## You'll Learn:
 
 1. **Intelligent tool selection** - How Claude decides which tools to use based on context
